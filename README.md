@@ -1,4 +1,4 @@
-# Open-e-Reader
+# Open e-Reader
 
 This repository contains open-source reverse engineered files for the Nintendo e-Reader for the Game Boy Advance. All layout and schematic files, and board scans, are included in the folders.
 
