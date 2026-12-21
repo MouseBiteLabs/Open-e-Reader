@@ -1,7 +1,9 @@
 # Open-e-Reader
 
-This is an open source reverse engineering of the Nintendo e-Reader for the Game Boy Advance. Boards have not been manufactured to verify accuracy. If ordering, be sure to order in 0.8mm thickness.
+This repository contains open-source reverse engineered files for the Nintendo e-Reader for the Game Boy Advance. All layout and schematic files, and board scans, are included in the folders.
 
-AGB-PEC-01 is an e-Reader release in the USA.
+Boards have not been manufactured to verify accuracy. If ordering, be sure to order in 0.8mm thickness.
 
-AGB-PES-10 is an e-Reader release in Japan.
+- AGB-PEC-01 is an e-Reader release in the USA.
+
+- AGB-PES-10 is an e-Reader release in Japan.
